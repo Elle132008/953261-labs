@@ -17,7 +17,7 @@ npm start
 Then open <http://localhost:3000> and <http://localhost:3000/api/me>.
 
 ## What I learned today
-
+ 
 I leart how to properly use GitHub and push and commit
 
 ## AI-use statement
